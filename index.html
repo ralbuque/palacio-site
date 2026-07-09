@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Palácio Assombrado — Sessão espírita ordinária da República</title>
+<meta name="description" content="Os fantasmas dos ex-presidentes do Brasil se reúnem no Palácio do Catete para discutir a situação do país — e decidir de quem é a culpa.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👻</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --preto-palacio: #0a0f0c;
+    --verde-abismo: #0e1511;
+    --verde-cripta: #131c16;
+    --borda: #263229;
+    --dourado: #c9a84c;
+    --dourado-palido: #a08a48;
+    --fantasma: #8fd9a0;
+    --texto: #c3cfc5;
+    --texto-sumido: #78877b;
+    --serif-titulo: 'Cinzel', serif;
+    --serif-corpo: 'Cormorant Garamond', Georgia, serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--preto-palacio);
+    color: var(--texto);
+    font-family: var(--serif-corpo);
+    font-size: 19px;
+    line-height: 1.6;
+  }
+  a { color: var(--fantasma); }
+
+  /* ---------- Navegação ---------- */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 10;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 5vw;
+    background: rgba(10, 15, 12, 0.88);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--borda);
+  }
+  nav .marca {
+    font-family: var(--serif-titulo);
+    font-size: 15px; letter-spacing: 3px;
+    color: var(--dourado); text-decoration: none;
+  }
+  nav .links a {
+    font-family: var(--serif-corpo);
+    font-size: 17px; color: var(--texto-sumido);
+    text-decoration: none; margin-left: 28px;
+    transition: color .3s;
+  }
+  nav .links a:hover { color: var(--fantasma); }
+
+  /* ---------- Hero ---------- */
+  header {
+    position: relative;
+    min-height: 100vh;
+    display: flex; flex-direction: column;
+    justify-content: center; align-items: center;
+    text-align: center; padding: 100px 6vw 60px;
+    overflow: hidden;
+  }
+  .catete {
+    position: absolute; inset: 0;
+    background-image: url('https://commons.wikimedia.org/wiki/Special:FilePath/Pal%C3%A1cio%20do%20Catete%20-%20fachada.jpg?width=1600');
+    background-size: cover;
+    background-position: center 30%;
+    filter: grayscale(1) brightness(0.5) sepia(0.35) hue-rotate(75deg) saturate(0.9);
+    animation: assombrar 14s ease-in-out infinite;
+  }
+  @keyframes assombrar {
+    0%, 100% { filter: grayscale(1) brightness(0.5) sepia(0.35) hue-rotate(75deg) saturate(0.9); }
+    50%      { filter: grayscale(1) brightness(0.42) sepia(0.45) hue-rotate(85deg) saturate(1.1); }
+  }
+  .veu {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse at 50% 90%, rgba(143, 217, 160, 0.10), transparent 55%),
+      linear-gradient(to bottom, rgba(10,15,12,0.75) 0%, rgba(10,15,12,0.45) 45%, rgba(10,15,12,0.97) 100%);
+  }
+  header > div { position: relative; }
+  .convocacao {
+    font-style: italic; font-size: 16px;
+    letter-spacing: 4px; color: var(--fantasma);
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-family: var(--serif-titulo);
+    font-weight: 600; font-size: clamp(40px, 8vw, 84px);
+    color: var(--dourado); line-height: 1.1;
+    text-shadow: 0 0 40px rgba(0,0,0,0.9);
+    margin-bottom: 20px;
+  }
+  .tagline {
+    font-size: clamp(19px, 2.5vw, 24px);
+    max-width: 560px; margin: 0 auto 36px;
+    color: var(--texto);
+  }
+  .cta {
+    display: inline-block;
+    font-family: var(--serif-titulo);
+    font-size: 15px; letter-spacing: 2px;
+    color: var(--preto-palacio);
+    background: var(--fantasma);
+    padding: 14px 34px;
+    text-decoration: none;
+    border: 1px solid var(--fantasma);
+    transition: background .3s, color .3s;
+  }
+  .cta:hover { background: transparent; color: var(--fantasma); }
+  .local {
+    position: absolute; bottom: 22px; left: 0; right: 0;
+    font-style: italic; font-size: 15px;
+    color: var(--texto-sumido); letter-spacing: 1px;
+  }
+
+  /* ---------- Seções ---------- */
+  section { padding: 90px 6vw; max-width: 1100px; margin: 0 auto; }
+  .rubrica {
+    font-style: italic; font-size: 15px; letter-spacing: 4px;
+    color: var(--fantasma); text-align: center; margin-bottom: 10px;
+  }
+  h2 {
+    font-family: var(--serif-titulo);
+    font-weight: 400; font-size: clamp(26px, 4vw, 38px);
+    color: var(--dourado); text-align: center;
+    margin-bottom: 18px;
+  }
+  .abertura {
+    max-width: 640px; margin: 0 auto;
+    text-align: center; color: var(--texto);
+  }
+
+  /* ---------- Galeria dos finados ---------- */
+  .finados {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 26px; margin-top: 50px;
+  }
+  .finado {
+    background: var(--verde-cripta);
+    border: 1px solid var(--borda);
+    padding: 22px 18px 24px;
+    text-align: center;
+    transition: transform .4s ease, border-color .4s;
+  }
+  .finado:hover { transform: translateY(-6px); border-color: var(--dourado-palido); }
+  .moldura {
+    width: 150px; height: 190px;
+    margin: 0 auto 16px;
+    border: 3px double var(--dourado-palido);
+    background-color: var(--verde-abismo);
+    background-size: cover; background-position: center top;
+    filter: grayscale(1) sepia(0.25) hue-rotate(70deg) brightness(0.85);
+    opacity: 0.85;
+    transition: opacity .4s, filter .4s;
+  }
+  .finado:hover .moldura { opacity: 1; filter: grayscale(0.7) sepia(0.15) hue-rotate(40deg) brightness(1); }
+  .finado.viva .moldura { filter: none; opacity: 1; border-color: var(--fantasma); }
+  .finado.viva .epiteto { color: var(--dourado); }
+  .finado h3 {
+    font-family: var(--serif-titulo);
+    font-weight: 400; font-size: 17px;
+    color: var(--dourado); margin-bottom: 2px;
+  }
+  .epiteto { font-style: italic; font-size: 17px; color: var(--fantasma); }
+  .datas { font-size: 15px; color: var(--texto-sumido); margin-top: 6px; }
+  .frase { font-style: italic; font-size: 16px; color: var(--texto); margin-top: 10px; }
+
+  /* ---------- Episódios ---------- */
+  #episodios { border-top: 1px solid var(--borda); }
+  .sessao-completa { max-width: 860px; margin: 50px auto 0; }
+  .destaque { border-color: var(--dourado-palido); }
+  .ver-mais { text-align: center; margin-top: 22px; font-style: italic; }
+  .episodio {
+    background: var(--verde-cripta);
+    border: 1px solid var(--borda);
+  }
+  .episodio .video { aspect-ratio: 16 / 9; width: 100%; background: var(--verde-abismo); position: relative; }
+  .episodio iframe { width: 100%; height: 100%; border: 0; display: block; }
+  .episodio .ficha { padding: 16px 18px 20px; }
+  .episodio h3 {
+    font-family: var(--serif-titulo); font-weight: 400;
+    font-size: 16px; color: var(--dourado);
+  }
+  .episodio p { font-size: 16px; color: var(--texto-sumido); font-style: italic; margin-top: 4px; }
+
+  /* ---------- Rodapé ---------- */
+  footer {
+    border-top: 1px solid var(--borda);
+    padding: 50px 6vw 40px;
+    text-align: center;
+  }
+  footer .carimbo {
+    font-family: var(--serif-titulo);
+    font-size: 13px; letter-spacing: 3px;
+    color: var(--dourado-palido);
+    border: 1px solid var(--dourado-palido);
+    display: inline-block; padding: 8px 20px;
+    transform: rotate(-2deg); margin-bottom: 24px;
+  }
+  footer p { font-size: 15px; color: var(--texto-sumido); max-width: 620px; margin: 6px auto; }
+  footer a { color: var(--texto-sumido); }
+
+  @media (max-width: 640px) {
+    nav .links a { margin-left: 16px; font-size: 15px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="marca" href="#">PALÁCIO ASSOMBRADO</a>
+  <span class="links">
+    <a href="#finados">Os finados</a>
+    <a href="#episodios">Episódios</a>
+    <a href="#sobre">Sobre</a>
+    <a href="https://www.youtube.com/@PalacioAssombrado">YouTube</a>
+  </span>
+</nav>
+
+<header>
+  <div class="catete" role="img" aria-label="Fachada do Palácio do Catete em fotografia do século XIX, escurecida"></div>
+  <div class="veu"></div>
+  <div>
+    <p class="convocacao">SESSÃO ESPÍRITA ORDINÁRIA — EM CARÁTER PERMANENTE</p>
+    <h1>Palácio<br>Assombrado</h1>
+    <p class="tagline">Os ex-presidentes do Brasil voltaram do além para discutir a situação do país — e decidir, de uma vez por todas, de quem é a culpa.</p>
+    <a class="cta" href="#episodios">ASSISTIR À SESSÃO</a>
+  </div>
+  <p class="local">Palácio do Catete, Rio de Janeiro — sede espiritual da República</p>
+</header>
+
+<section id="sobre">
+  <p class="rubrica">ATA DE ABERTURA</p>
+  <h2>A República não morreu. Ela só desencarnou.</h2>
+  <p class="abertura">
+    Toda noite, quando o Museu da República fecha as portas, o Palácio do Catete retoma
+    sua antiga função. Nos salões onde já se despachou, conspirou e se derramou sangue
+    presidencial, os finados chefes da nação se reúnem para a pauta única que atravessa
+    os séculos: <em>de quem é a culpa?</em> Cada episódio é uma sessão. Ninguém sai absolvido.
+  </p>
+</section>
+
+<section id="finados">
+  <p class="rubrica">GALERIA OFICIAL</p>
+  <h2>Os finados convocados</h2>
+  <div class="finados">
+    <div class="finado">
+      <div class="moldura" style="background-image:url('img/deodoro.jpg')"></div>
+      <h3>Marechal Deodoro</h3>
+      <p class="epiteto">O Proclamador</p>
+      <p class="datas">Presidência 1889–1891 · † 1892</p>
+      <p class="frase">"Fundei isso aqui. Reclamem com os outros."</p>
+    </div>
+    <div class="finado">
+      <div class="moldura" style="background-image:url('img/vargas.jpg')"></div>
+      <h3>Getúlio Vargas</h3>
+      <p class="epiteto">O Anfitrião</p>
+      <p class="datas">Presidência 1930–1945, 1951–1954 · † 1954</p>
+      <p class="frase">"Saí da vida para entrar na história. Do palácio, nunca saí."</p>
+    </div>
+    <div class="finado">
+      <div class="moldura" style="background-image:url('img/jk.jpg')"></div>
+      <h3>Juscelino Kubitschek</h3>
+      <p class="epiteto">O Otimista</p>
+      <p class="datas">Presidência 1956–1961 · † 1976</p>
+      <p class="frase">"Mudei a capital, mas assombrar mesmo, só no Rio."</p>
+    </div>
+    <div class="finado">
+      <div class="moldura" style="background-image:url('img/jango.jpg')"></div>
+      <h3>João Goulart</h3>
+      <p class="epiteto">O Interrompido</p>
+      <p class="datas">Presidência 1961–1964 · † 1976</p>
+      <p class="frase">"Eu ia fazer as reformas. Ia."</p>
+    </div>
+    <div class="finado">
+      <div class="moldura" style="background-image:url('img/medici.jpg')"></div>
+      <h3>General Médici</h3>
+      <p class="epiteto">O Silencioso</p>
+      <p class="datas">Presidência 1969–1974 · † 1985</p>
+      <p class="frase">"Nada consta nos autos."</p>
+    </div>
+    <div class="finado">
+      <div class="moldura" style="background-image:url('img/janio.jpg')"></div>
+      <h3>Jânio Quadros</h3>
+      <p class="epiteto">O Renunciante</p>
+      <p class="datas">Presidência 1961 · † 1992</p>
+      <p class="frase">"Renunciei por forças ocultas. Hoje, as forças ocultas sou eu."</p>
+    </div>
+    <div class="finado">
+      <div class="moldura" style="background-image:url('img/itamar.jpg')"></div>
+      <h3>Itamar Franco</h3>
+      <p class="epiteto">O Improvável</p>
+      <p class="datas">Presidência 1992–1994 · † 2011</p>
+      <p class="frase">"Ninguém esperava por mim. Nem eu."</p>
+    </div>
+    <div class="finado viva">
+      <div class="moldura" style="background-image:url('img/cleide.jpg')"></div>
+      <h3>D. Cleide</h3>
+      <p class="epiteto">A Única Viva</p>
+      <p class="datas">Faxineira do museu · em exercício</p>
+      <p class="frase">"Eu só vim limpar. Ninguém me paga hora extra de sessão espírita."</p>
+    </div>
+  </div>
+</section>
+
+<section id="episodios">
+  <p class="rubrica">PAUTA DA SESSÃO</p>
+  <h2>Episódios</h2>
+  <div class="sessao-completa">
+    <div class="episodio destaque">
+      <div class="video">
+        <iframe src="https://www.youtube.com/embed/videoseries?list=PLDt0kzs-Y2qw"
+                title="Palácio Assombrado — série em ordem"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="ficha">
+        <h3>A sessão, em ordem</h3>
+        <p>Todos os episódios já apurados — novos capítulos são anexados aos autos automaticamente.</p>
+      </div>
+    </div>
+    <p class="ver-mais">
+      <a href="https://www.youtube.com/playlist?list=PLDt0kzs-Y2qw">Consultar a playlist completa →</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.youtube.com/@PalacioAssombrado">Inscrever-se no canal para ser notificado das próximas sessões →</a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p class="carimbo">ARQUIVO MORTO — REPÚBLICA FEDERATIVA DO ALÉM</p>
+  <p>Palácio Assombrado é uma obra de sátira histórica. Os finados não foram consultados — mas também nunca pediram licença para nada.</p>
+  <p>Fotografia da fachada do Palácio do Catete: Marc Ferrez (c. 1889–1895), domínio público, via
+    <a href="https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Catete_-_fachada.jpg">Wikimedia Commons</a>.</p>
+</footer>
+
+</body>
+</html>
