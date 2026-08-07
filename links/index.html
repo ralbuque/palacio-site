@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Links — Palácio Assombrado</title>
+<meta name="description" content="Canais oficiais do Palácio Assombrado: YouTube, X, Instagram, TikTok e contato.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👻</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --preto-palacio: #0a0f0c;
+    --verde-cripta: #131c16;
+    --borda: #263229;
+    --dourado: #c9a84c;
+    --dourado-palido: #a08a48;
+    --fantasma: #8fd9a0;
+    --texto: #c3cfc5;
+    --texto-sumido: #78877b;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--preto-palacio);
+    color: var(--texto);
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 19px; line-height: 1.6;
+    min-height: 100vh;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 60px 20px 40px;
+    background-image: radial-gradient(ellipse at 50% 0%, rgba(143,217,160,0.06), transparent 60%);
+  }
+  .voltar {
+    font-style: italic; font-size: 16px;
+    color: var(--texto-sumido); text-decoration: none;
+    margin-bottom: 36px; display: inline-block;
+  }
+  .voltar:hover { color: var(--fantasma); }
+  h1 {
+    font-family: 'Cinzel', serif; font-weight: 600;
+    font-size: clamp(28px, 6vw, 40px);
+    color: var(--dourado); text-align: center;
+  }
+  .rubrica {
+    font-style: italic; font-size: 15px; letter-spacing: 4px;
+    color: var(--fantasma); text-align: center;
+    margin: 8px 0 40px;
+  }
+  .canais { width: 100%; max-width: 480px; display: grid; gap: 16px; }
+  .canal {
+    display: flex; align-items: center; gap: 16px;
+    background: var(--verde-cripta);
+    border: 1px solid var(--borda);
+    padding: 16px 20px;
+    text-decoration: none; color: var(--texto);
+    transition: transform .3s, border-color .3s;
+  }
+  .canal:hover { transform: translateY(-3px); border-color: var(--dourado-palido); }
+  .canal.principal { border-color: var(--dourado-palido); }
+  .canal img, .canal svg { width: 26px; height: 26px; flex-shrink: 0; }
+  .canal .nome {
+    font-family: 'Cinzel', serif; font-size: 15px;
+    letter-spacing: 1px; color: var(--dourado);
+  }
+  .canal .desc { font-style: italic; font-size: 16px; color: var(--texto-sumido); }
+  .selo {
+    font-size: 13px; letter-spacing: 2px; font-family: 'Cinzel', serif;
+    color: var(--fantasma); border: 1px solid var(--fantasma);
+    padding: 2px 8px; margin-left: auto; white-space: nowrap;
+  }
+  footer { margin-top: 60px; text-align: center; }
+  footer .carimbo {
+    font-family: 'Cinzel', serif; font-size: 12px; letter-spacing: 3px;
+    color: var(--dourado-palido); border: 1px solid var(--dourado-palido);
+    display: inline-block; padding: 7px 16px; transform: rotate(-2deg);
+  }
+</style>
+</head>
+<body>
+
+<a class="voltar" href="../">← retornar ao salão principal</a>
+
+<h1>Palácio Assombrado</h1>
+<p class="rubrica">CANAIS OFICIAIS DO ALÉM</p>
+
+<div class="canais">
+  <a class="canal principal" href="https://www.youtube.com/@palacioassombrado">
+    <img src="https://cdn.simpleicons.org/youtube/c9a84c" alt="" aria-hidden="true">
+    <span>
+      <span class="nome">YouTube</span><br>
+      <span class="desc">as sessões completas, em ordem</span>
+    </span>
+    <span class="selo">SEDE</span>
+  </a>
+  <a class="canal" href="https://x.com/palacioassombra">
+    <img src="https://cdn.simpleicons.org/x/c9a84c" alt="" aria-hidden="true">
+    <span>
+      <span class="nome">X</span><br>
+      <span class="desc">despachos curtos e mal-assombrados</span>
+    </span>
+  </a>
+  <a class="canal" href="https://www.instagram.com/palacioassombra">
+    <img src="https://cdn.simpleicons.org/instagram/c9a84c" alt="" aria-hidden="true">
+    <span>
+      <span class="nome">Instagram</span><br>
+      <span class="desc">retratos oficiais e bastidores da cripta</span>
+    </span>
+  </a>
+  <a class="canal" href="https://www.tiktok.com/@palacioassombrado">
+    <img src="https://cdn.simpleicons.org/tiktok/c9a84c" alt="" aria-hidden="true">
+    <span>
+      <span class="nome">TikTok</span><br>
+      <span class="desc">assombrações de bolso</span>
+    </span>
+  </a>
+  <a class="canal" href="mailto:palacioassombrado@gmail.com">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#c9a84c" stroke-width="1.6" aria-hidden="true">
+      <rect x="3" y="5" width="18" height="14" rx="1"></rect>
+      <path d="M3 7l9 6 9-6"></path>
+    </svg>
+    <span>
+      <span class="nome">Contato</span><br>
+      <span class="desc">palacioassombrado@gmail.com</span>
+    </span>
+  </a>
+</div>
+
+<footer>
+  <p class="carimbo">ARQUIVO MORTO — REPÚBLICA FEDERATIVA DO ALÉM</p>
+</footer>
+
+</body>
+</html>

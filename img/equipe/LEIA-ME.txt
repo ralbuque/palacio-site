@@ -1,0 +1,1 @@
+Fotos da equipe: peter.jpg, ana.jpg, gabriel.jpg, rafael.jpg (quadradas, ~400x400). Enquanto não existirem, o site mostra as iniciais.

@@ -172,6 +172,41 @@
   .datas { font-size: 15px; color: var(--texto-sumido); margin-top: 6px; }
   .frase { font-style: italic; font-size: 16px; color: var(--texto); margin-top: 10px; }
 
+  /* ---------- Equipe ---------- */
+  #equipe { border-top: 1px solid var(--borda); }
+  .vivos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 26px; margin-top: 50px;
+  }
+  .vivo { text-align: center; }
+  .retrato-vivo {
+    width: 120px; height: 120px;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    border: 2px solid var(--dourado-palido);
+    background-color: var(--verde-cripta);
+    position: relative; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .retrato-vivo img {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover; object-position: center top;
+  }
+  .retrato-vivo span {
+    font-family: var(--serif-titulo); font-size: 30px;
+    color: var(--dourado-palido); opacity: 0.7;
+  }
+  .vivo h3 {
+    font-family: var(--serif-titulo); font-weight: 400;
+    font-size: 16px; color: var(--dourado);
+  }
+  .funcao { font-style: italic; font-size: 16px; color: var(--texto-sumido); margin-top: 4px; }
+  .sociais { margin-top: 10px; display: flex; justify-content: center; gap: 14px; }
+  .sociais img { width: 18px; height: 18px; opacity: 0.75; transition: opacity .3s; }
+  .sociais a:hover img { opacity: 1; }
+
   /* ---------- Episódios ---------- */
   #episodios { border-top: 1px solid var(--borda); }
   .sessao-completa { max-width: 860px; margin: 50px auto 0; }
@@ -196,6 +231,15 @@
     padding: 50px 6vw 40px;
     text-align: center;
   }
+  footer .redes {
+    display: flex; justify-content: center; gap: 26px;
+    margin-bottom: 28px;
+  }
+  footer .redes img, footer .redes svg {
+    width: 24px; height: 24px; display: block;
+    opacity: 0.8; transition: opacity .3s, transform .3s;
+  }
+  footer .redes a:hover img, footer .redes a:hover svg { opacity: 1; transform: translateY(-3px); }
   footer .carimbo {
     font-family: var(--serif-titulo);
     font-size: 13px; letter-spacing: 3px;
@@ -218,9 +262,11 @@
   <a class="marca" href="#">PALÁCIO ASSOMBRADO</a>
   <span class="links">
     <a href="#finados">Os finados</a>
+    <a href="#equipe">Equipe</a>
     <a href="#episodios">Episódios</a>
     <a href="#sobre">Sobre</a>
-    <a href="https://www.youtube.com/@PalacioAssombrado">YouTube</a>
+    <a href="https://www.youtube.com/@palacioassombrado">YouTube</a>
+    <a href="links/">Links</a>
   </span>
 </nav>
 
@@ -310,6 +356,44 @@
   </div>
 </section>
 
+<section id="equipe">
+  <p class="rubrica">EXPEDIENTE</p>
+  <h2>Os vivos responsáveis</h2>
+  <p class="abertura">Toda assombração precisa de gente de carne e osso do lado de cá. Estes respondem pelos autos:</p>
+  <div class="vivos">
+    <div class="vivo">
+      <div class="retrato-vivo"><span>PT</span><img src="img/equipe/peter.jpg" alt="" onerror="this.remove()"></div>
+      <h3>Peter Turguniev</h3>
+      <p class="funcao">Direção e produção</p>
+      <p class="sociais">
+        <a href="https://www.youtube.com/@pturguniev" aria-label="YouTube de Peter"><img src="https://cdn.simpleicons.org/youtube/a08a48" alt="YouTube"></a>
+        <a href="https://x.com/peter_ancapsu" aria-label="X de Peter"><img src="https://cdn.simpleicons.org/x/a08a48" alt="X"></a>
+      </p>
+    </div>
+    <div class="vivo">
+      <div class="retrato-vivo"><span>AP</span><img src="img/equipe/ana.jpg" alt="" onerror="this.remove()"></div>
+      <h3>Ana Paula Leite</h3>
+      <p class="funcao">Arte, inteligência artificial, personagens e montagem final</p>
+      <p class="sociais"></p>
+    </div>
+    <div class="vivo">
+      <div class="retrato-vivo"><span>GQ</span><img src="img/equipe/gabriel.jpg" alt="" onerror="this.remove()"></div>
+      <h3>Gabriel Quintessência</h3>
+      <p class="funcao">Autor dos textos</p>
+      <p class="sociais">
+        <a href="https://x.com/EssenciaQuint" aria-label="X de Gabriel"><img src="https://cdn.simpleicons.org/x/a08a48" alt="X"></a>
+        <a href="https://www.instagram.com/quintessencia.lib" aria-label="Instagram de Gabriel"><img src="https://cdn.simpleicons.org/instagram/a08a48" alt="Instagram"></a>
+      </p>
+    </div>
+    <div class="vivo">
+      <div class="retrato-vivo"><span>RL</span><img src="img/equipe/rafael.jpg" alt="" onerror="this.remove()"></div>
+      <h3>Rafael Leafar</h3>
+      <p class="funcao">Dublagem e vozes</p>
+      <p class="sociais"></p>
+    </div>
+  </div>
+</section>
+
 <section id="episodios">
   <p class="rubrica">PAUTA DA SESSÃO</p>
   <h2>Episódios</h2>
@@ -335,6 +419,13 @@
 </section>
 
 <footer>
+  <div class="redes">
+    <a href="https://www.youtube.com/@palacioassombrado" aria-label="YouTube"><img src="https://cdn.simpleicons.org/youtube/a08a48" alt="YouTube"></a>
+    <a href="https://x.com/palacioassombra" aria-label="X"><img src="https://cdn.simpleicons.org/x/a08a48" alt="X"></a>
+    <a href="https://www.instagram.com/palacioassombra" aria-label="Instagram"><img src="https://cdn.simpleicons.org/instagram/a08a48" alt="Instagram"></a>
+    <a href="https://www.tiktok.com/@palacioassombrado" aria-label="TikTok"><img src="https://cdn.simpleicons.org/tiktok/a08a48" alt="TikTok"></a>
+    <a href="mailto:palacioassombrado@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="#a08a48" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"></rect><path d="M3 7l9 6 9-6"></path></svg></a>
+  </div>
   <p class="carimbo">ARQUIVO MORTO — REPÚBLICA FEDERATIVA DO ALÉM</p>
   <p>Palácio Assombrado é uma obra de sátira histórica. Os finados não foram consultados — mas também nunca pediram licença para nada.</p>
   <p>Fotografia da fachada do Palácio do Catete: Marc Ferrez (c. 1889–1895), domínio público, via
